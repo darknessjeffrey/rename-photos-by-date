@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # rename-photos-by-date
 # Problem: hundreds of photos named IMG_1234, DSC_0001, ... mean nothing.
 # This script renames every photo in a folder to the date and time it was
